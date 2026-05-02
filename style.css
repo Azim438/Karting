@@ -1,0 +1,250 @@
+:root{
+    --surface:#0e1514;
+    --on-surface:#dde4e3;
+    --primary:#80d4d5;
+    --on-primary:#003737;
+    --tertiary-container:#d3e3ff;
+    --on-tertiary-container:#344863;
+    --surface-container:#1a2121;
+}
+.contents{
+    display: flex;
+}
+
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+header{
+    padding: 16px;
+}
+main{
+    max-width: 1200px;
+    margin:auto;
+    background-color: var(--surface-container);
+    padding: 30px;
+    border-radius: 32px;
+}
+img{
+    border-radius: 32px;
+}
+
+.spisok{
+    width: fit-content;
+    list-style-position: inside;
+    margin: auto;
+}
+nav a    {
+    color: var(--on-surface);
+    
+    font-size: 20px;
+}
+nav a:hover{
+    color: var(--primary);
+}
+.menu {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 25px;
+    list-style-type: none;
+    justify-content: center;
+    
+}
+
+
+
+body{
+    background-color:var(--surface);
+    color:var(--on-surface) ;
+    font-family: "Oswald", sans-serif;
+}
+.burger span{
+    background-color: rgb(0, 0, 0);
+}
+.burger{
+    width: 30px;
+    height: 22px;
+    display: flex;
+    display: none;
+    flex-direction: column;
+    justify-content: space-around;
+    cursor: pointer;
+}
+.burger span{
+    background-color: rgb(255, 255, 255);
+    height: 2px;
+}
+.burger.active span:nth-child(1){
+    transform: rotate(45deg) translate(8px);
+}
+.burger.active span:nth-child(2){
+    display: none;
+}
+.burger.active span:nth-child(3){
+    transform: rotate(315deg) translate(8px);
+}
+
+    .button{
+        position: absolute;
+        right: 10px;
+        top: 10px;
+    }
+
+
+    
+    p {
+        display: flex;
+        font-family: "Oswald", sans-serif;
+        font-size: 20px;
+}
+    img {
+        width:50%
+        }
+    footer{
+        background-color:var(--tertiary-container);
+        color:var(--on-tertiary-container);
+        height: 110px;
+        margin-top: 16px;
+    } 
+
+
+
+
+
+
+
+
+    body.ba {
+        background-color: rgb(215, 215, 215);
+    }
+    header.ba {
+        background-color: rgb(255, 0, 0);
+        height: 120px;
+    }
+    nav a.ba  {
+        color: rgb(255, 255, 255);
+        font-family: "Oswald", sans-serif;
+        font-size: 20px;
+    }
+    footer.ba{
+        background-color: rgb(7, 131, 0);
+    }
+
+
+
+
+
+    body.s {
+        background-color: rgb(255, 255, 255);
+    }
+    header.s {
+        background-color: rgb(255, 0, 0);
+        height: 120px;
+    }
+    nav a.s  {
+        color: rgb(0, 0, 0);
+        font-family: "Oswald", sans-serif;
+        font-size: 20px;
+    }
+    footer.s{
+        background-color: rgb(226, 0, 0);
+    }
+
+
+
+
+
+
+
+    body.m {
+        background-color: rgb(255, 251, 0);
+    }
+    header.m {
+        background-color: rgb(0, 195, 255);
+        height: 120px;
+        
+    }
+    nav a.m  {
+        color: rgb(255, 255, 255);
+        font-family: "Oswald", sans-serif;
+        font-size: 20px;
+    }
+    footer.m{
+        background-color: rgb(0, 195, 255);
+    }
+
+
+
+    .forma {
+        display: flex;
+        flex-direction: column;
+        width: 40%;
+        justify-content: space-around;
+        height: 35vh;
+        border-radius: 20px;
+        border: 10px solid black;
+        padding: 0.5%;
+    }
+
+    .forma input,button{
+        border-radius: 20px;
+    }
+
+    label{
+        text-align: center;
+    }
+    textarea{
+        height:10vh;
+        width: 100%;
+    }
+    
+    body.d {
+        background-color: rgb(255, 251, 0);
+    }
+    header.d {
+        background-color: rgb(0, 195, 255);
+        height: 120px;
+        
+    }
+    nav a.d {
+        color: rgb(255, 255, 255);
+        font-family: "Oswald", sans-serif;
+        font-size: 20px;
+    }
+    footer.d{
+        background-color: rgb(0, 195, 255);
+    }
+
+    
+    @media (max-width: 548px){
+        .burger{
+            display: flex;
+            position: absolute;
+            top: 10px;
+            right: 10px;
+        }
+        .menu{
+            display: none;
+            
+        }
+        .menu.show{
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            height: 15vh;
+            background-color:rgb(0, 0, 0);
+            opacity: 5%;
+        }
+        
+        
+        nav{
+            width: 100%;
+        }
+        main{
+            padding: 10px;
+            
+        }
+    }
